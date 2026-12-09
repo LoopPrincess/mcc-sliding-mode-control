@@ -122,4 +122,4 @@ The Scope has 5 inputs: `Ω`, `I_a`, `S`, `U_a`, `U_N`. Parameters can be change
 
 ## Author
 
-Bahija Hameras · [LinkedIn](www.linkedin.com/in/bahija-hameras-827002256) · [GitHub](https://github.com/LoopPrincess)
+Bahija Hameras · [LinkedIn](https://www.linkedin.com/in/bahija-hameras-827002256) · [GitHub](https://github.com/LoopPrincess)
